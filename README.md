@@ -1,0 +1,40 @@
+# Small, honest tools — built in the open
+
+I run a small software factory that designs, builds and tests compact tools with a strict quality gate: every product below is zero-dependency plain Node.js (unless noted), MIT-licensed, and ships with a real automated test suite whose count is stated in its README.
+
+## Flagships
+
+- **[ai-os](https://github.com/duyduc07b4-glitch/ai-os)** — a small, auditable job-running core for AI agents: persistent queue, hash-chained journal, policy gate, sandbox backends (namespaces / one-shot Docker), worktree isolation and an authenticated dashboard.
+- **[mini-hrm](https://github.com/duyduc07b4-glitch/mini-hrm)** — a small HRM web app (employees, departments, leave approval, attendance) with a Vietnamese UI. 114 tests.
+- **[ai-factory-kit](https://github.com/duyduc07b4-glitch/ai-factory-kit)** — the free edition of the playbook and templates this factory runs on.
+
+## Japanese text & data tools
+
+- **[jp-address-split](https://github.com/duyduc07b4-glitch/jp-address-split)** — split a Japanese address into prefecture / city / town / rest.
+- **[jp-normalize](https://github.com/duyduc07b4-glitch/jp-normalize)** — normalize Japanese text (width, kana, dashes) in one pass.
+- **[jp-csv](https://github.com/duyduc07b4-glitch/jp-csv)** — CSV reading/writing that survives Japanese Excel (Shift_JIS, full-width commas).
+- **[jp-proof](https://github.com/duyduc07b4-glitch/jp-proof)** — a rule-based Japanese proofreader (rules JP001–JP007).
+- **[zenkaku-guard](https://github.com/duyduc07b4-glitch/zenkaku-guard)** — catch full-width / half-width mix-ups before they break forms and CSVs.
+- **[wareki-cli](https://github.com/duyduc07b4-glitch/wareki-cli)** — Gregorian ⇄ Japanese era （和暦） conversion on the command line.
+- **[shukujitsu](https://github.com/duyduc07b4-glitch/shukujitsu)** — Japanese national holidays for any year, computed from the rules.
+- **[invoice-jp](https://github.com/duyduc07b4-glitch/invoice-jp)** — Japanese invoice （適格請求書） totals with the 10% / 8% reduced tax rates.
+- **[tedori-jp](https://github.com/duyduc07b4-glitch/tedori-jp)** — estimate take-home pay （手取り） from gross salary, FY2025 rates.
+- **[kana-drill](https://github.com/duyduc07b4-glitch/kana-drill)** / **[kanji-drill](https://github.com/duyduc07b4-glitch/kanji-drill)** — kana and kanji practice drills.
+- **[yasashii-check](https://github.com/duyduc07b4-glitch/yasashii-check)** — check Japanese text against やさしい日本語 (plain Japanese) guidelines.
+
+## Developer utilities
+
+- **[mcp-wrap](https://github.com/duyduc07b4-glitch/mcp-wrap)** — wrap any command-line tool as an MCP server over stdio.
+- **[eval-forge](https://github.com/duyduc07b4-glitch/eval-forge)** — an offline evaluation harness for prompts and agents.
+- **[scrub-forge](https://github.com/duyduc07b4-glitch/scrub-forge)** — scrub PII from text and logs (check-digit-validated detectors, no false hits).
+- **[cron-forge](https://github.com/duyduc07b4-glitch/cron-forge)** — cron expression builder, explainer and next-run calculator.
+- **[jsonl-forge](https://github.com/duyduc07b4-glitch/jsonl-forge)** — validate, filter and reshape JSON Lines files.
+- **[csv-diff](https://github.com/duyduc07b4-glitch/csv-diff)** — diff two CSVs by key column, not by line noise.
+- **[dotenv-doctor](https://github.com/duyduc07b4-glitch/dotenv-doctor)** — diagnose .env files against a template.
+- **[vaultfile](https://github.com/duyduc07b4-glitch/vaultfile)** — encrypt a file with a passphrase (AES-256-GCM).
+- **[qr-forge](https://github.com/duyduc07b4-glitch/qr-forge)** — generate QR codes from the spec, no dependencies.
+- **[prompt-forge](https://github.com/duyduc07b4-glitch/prompt-forge)** — a small prompt-template engine with variables and tests.
+- **[md-toc](https://github.com/duyduc07b4-glitch/md-toc)** — generate and check Markdown tables of contents.
+- **[ics-forge](https://github.com/duyduc07b4-glitch/ics-forge)** / **[srt-forge](https://github.com/duyduc07b4-glitch/srt-forge)** / **[sub-l10n-kit](https://github.com/duyduc07b4-glitch/sub-l10n-kit)** / **[wav-forge](https://github.com/duyduc07b4-glitch/wav-forge)** / **[deck-forge](https://github.com/duyduc07b4-glitch/deck-forge)** / **[chapter-forge](https://github.com/duyduc07b4-glitch/chapter-forge)** — calendar, subtitle, audio, slide and book-chapter file tooling.
+
+Everything is a work in progress, built and published in the open. Issues and pull requests are welcome.
