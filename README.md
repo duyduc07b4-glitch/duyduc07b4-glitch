@@ -4,7 +4,7 @@ I run a small software factory that designs, builds and tests compact tools with
 
 ## Flagships
 
-- **[ai-os](https://github.com/duyduc07b4-glitch/ai-os)** — a small, auditable job-running core for AI agents: persistent queue, hash-chained journal, policy gate, sandbox backends (namespaces / one-shot Docker / microVM), worktree isolation, an authenticated dashboard, project memory, and OpenTelemetry-style tracing. Latest release: [v0.5.0](https://github.com/duyduc07b4-glitch/ai-os/releases/tag/v0.5.0).
+- **[ai-os](https://github.com/duyduc07b4-glitch/ai-os)** — a small, auditable job-running core for AI agents: persistent queue, hash-chained journal, policy gate, sandbox backends (namespaces / one-shot Docker / microVM), worktree isolation, an authenticated dashboard, project memory, and OpenTelemetry-style tracing. Latest release: [v0.6.0](https://github.com/duyduc07b4-glitch/ai-os/releases/tag/v0.6.0).
 - **[mini-hrm](https://github.com/duyduc07b4-glitch/mini-hrm)** — a small HRM web app (employees, departments, leave approval, attendance) with a Vietnamese UI, self-service password change and sign-out of other sessions. 131 tests. Latest release: [v0.2.0](https://github.com/duyduc07b4-glitch/mini-hrm/releases/tag/v0.2.0).
 - **[ai-factory-kit](https://github.com/duyduc07b4-glitch/ai-factory-kit)** — the free edition of the playbook and templates this factory runs on.
 
@@ -28,10 +28,10 @@ I run a small software factory that designs, builds and tests compact tools with
 - **[mcp-wrap](https://github.com/duyduc07b4-glitch/mcp-wrap)** — wrap any command-line tool as an MCP server over stdio. Also installable as an Agent Skill: `npx skills add duyduc07b4-glitch/mcp-wrap`.
 - **[eval-forge](https://github.com/duyduc07b4-glitch/eval-forge)** — an offline evaluation harness for prompts and agents.
 - **[scrub-forge](https://github.com/duyduc07b4-glitch/scrub-forge)** — scrub PII from text and logs (check-digit-validated detectors, no false hits).
-- **[cron-forge](https://github.com/duyduc07b4-glitch/cron-forge)** — cron expression builder, explainer and next-run calculator.
+- **[cron-forge](https://github.com/duyduc07b4-glitch/cron-forge)** — cron expression builder, explainer and next-run calculator. Also installable as an Agent Skill: `npx skills add duyduc07b4-glitch/cron-forge`.
 - **[jsonl-forge](https://github.com/duyduc07b4-glitch/jsonl-forge)** — validate, filter and reshape JSON Lines files. Also installable as an Agent Skill: `npx skills add duyduc07b4-glitch/jsonl-forge`.
-- **[csv-diff](https://github.com/duyduc07b4-glitch/csv-diff)** — diff two CSVs by key column, not by line noise.
-- **[dotenv-doctor](https://github.com/duyduc07b4-glitch/dotenv-doctor)** — diagnose .env files against a template.
+- **[csv-diff](https://github.com/duyduc07b4-glitch/csv-diff)** — diff two CSVs by key column, not by line noise. Also installable as an Agent Skill: `npx skills add duyduc07b4-glitch/csv-diff`.
+- **[dotenv-doctor](https://github.com/duyduc07b4-glitch/dotenv-doctor)** — diagnose .env files against a template. Also installable as an Agent Skill: `npx skills add duyduc07b4-glitch/dotenv-doctor`.
 - **[vaultfile](https://github.com/duyduc07b4-glitch/vaultfile)** — encrypt a file with a passphrase (AES-256-GCM).
 - **[qr-forge](https://github.com/duyduc07b4-glitch/qr-forge)** — generate QR codes from the spec, no dependencies. Also installable as an Agent Skill: `npx skills add duyduc07b4-glitch/qr-forge`.
 - **[prompt-forge](https://github.com/duyduc07b4-glitch/prompt-forge)** — a small prompt-template engine with variables and tests.
