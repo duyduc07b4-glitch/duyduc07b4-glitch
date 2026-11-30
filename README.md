@@ -4,7 +4,7 @@ I run a small software factory that designs, builds and tests compact tools with
 
 ## Flagships
 
-- **[ai-os](https://github.com/duyduc07b4-glitch/ai-os)** — a small, auditable job-running core for AI agents: persistent queue, hash-chained journal, policy gate, sandbox backends (namespaces / one-shot Docker / microVM), worktree isolation, an authenticated dashboard, project memory, and OpenTelemetry-style tracing. Latest release: [v0.7.0](https://github.com/duyduc07b4-glitch/ai-os/releases/tag/v0.7.0).
+- **[ai-os](https://github.com/duyduc07b4-glitch/ai-os)** — a small, auditable job-running core for AI agents: persistent queue, hash-chained journal, policy gate, sandbox backends (namespaces / one-shot Docker / microVM), worktree isolation, an authenticated dashboard, project memory, and OpenTelemetry-style tracing. Latest release: [v0.8.0](https://github.com/duyduc07b4-glitch/ai-os/releases/tag/v0.8.0).
 - **[mini-hrm](https://github.com/duyduc07b4-glitch/mini-hrm)** — a small HRM web app (employees, departments, leave approval, attendance) with a Vietnamese UI, self-service password change, sign-out of other sessions and login sessions that survive server restarts. 137 tests. Latest release: [v0.3.0](https://github.com/duyduc07b4-glitch/mini-hrm/releases/tag/v0.3.0).
 - **[ai-factory-kit](https://github.com/duyduc07b4-glitch/ai-factory-kit)** — the free edition of the playbook and templates this factory runs on.
 
@@ -39,6 +39,8 @@ I run a small software factory that designs, builds and tests compact tools with
 - **[ics-forge](https://github.com/duyduc07b4-glitch/ics-forge)** — CSV/JSON event lists to standards-compliant .ics calendar files. Also installable as an Agent Skill: `npx skills add duyduc07b4-glitch/ics-forge`.
 - **[srt-forge](https://github.com/duyduc07b4-glitch/srt-forge)** — convert, shift, resync and validate SRT/WebVTT subtitles. Also installable as an Agent Skill: `npx skills add duyduc07b4-glitch/srt-forge`.
 - **[deck-forge](https://github.com/duyduc07b4-glitch/deck-forge)** — Markdown/CSV notes to Anki flashcards. Also installable as an Agent Skill: `npx skills add duyduc07b4-glitch/deck-forge`.
-- **[sub-l10n-kit](https://github.com/duyduc07b4-glitch/sub-l10n-kit)** / **[wav-forge](https://github.com/duyduc07b4-glitch/wav-forge)** / **[chapter-forge](https://github.com/duyduc07b4-glitch/chapter-forge)** — subtitle localisation, audio and book-chapter file tooling.
+- **[chapter-forge](https://github.com/duyduc07b4-glitch/chapter-forge)** — subtitle files to YouTube chapter lists. Also installable as an Agent Skill: `npx skills add duyduc07b4-glitch/chapter-forge`.
+- **[wav-forge](https://github.com/duyduc07b4-glitch/wav-forge)** — WAV cleanup: info, trim, normalize, split. Also installable as an Agent Skill: `npx skills add duyduc07b4-glitch/wav-forge`.
+- **[sub-l10n-kit](https://github.com/duyduc07b4-glitch/sub-l10n-kit)** — subtitle localisation tables: extract, check, merge. Also installable as an Agent Skill: `npx skills add duyduc07b4-glitch/sub-l10n-kit`.
 
 Everything is a work in progress, built and published in the open. Issues and pull requests are welcome.
