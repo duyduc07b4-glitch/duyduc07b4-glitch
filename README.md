@@ -4,7 +4,7 @@ I run a small software factory that designs, builds and tests compact tools with
 
 ## Flagships
 
-- **[ai-os](https://github.com/duyduc07b4-glitch/ai-os)** — a small, auditable job-running core for AI agents: persistent queue, hash-chained journal, policy gate, sandbox backends (namespaces / one-shot Docker), worktree isolation and an authenticated dashboard.
+- **[ai-os](https://github.com/duyduc07b4-glitch/ai-os)** — a small, auditable job-running core for AI agents: persistent queue, hash-chained journal, policy gate, sandbox backends (namespaces / one-shot Docker / microVM), worktree isolation, an authenticated dashboard, project memory, and OpenTelemetry-style tracing. Latest release: [v0.4.0](https://github.com/duyduc07b4-glitch/ai-os/releases/tag/v0.4.0).
 - **[mini-hrm](https://github.com/duyduc07b4-glitch/mini-hrm)** — a small HRM web app (employees, departments, leave approval, attendance) with a Vietnamese UI. 114 tests.
 - **[ai-factory-kit](https://github.com/duyduc07b4-glitch/ai-factory-kit)** — the free edition of the playbook and templates this factory runs on.
 
@@ -24,6 +24,7 @@ I run a small software factory that designs, builds and tests compact tools with
 
 ## Developer utilities
 
+- **[tok-forge](https://github.com/duyduc07b4-glitch/tok-forge)** — a CLI proxy that compresses command output (git, tests, grep, ls) before an AI agent reads it: fewer tokens, fail-open, zero dependencies. Also installable as an Agent Skill: `npx skills add duyduc07b4-glitch/tok-forge`.
 - **[mcp-wrap](https://github.com/duyduc07b4-glitch/mcp-wrap)** — wrap any command-line tool as an MCP server over stdio.
 - **[eval-forge](https://github.com/duyduc07b4-glitch/eval-forge)** — an offline evaluation harness for prompts and agents.
 - **[scrub-forge](https://github.com/duyduc07b4-glitch/scrub-forge)** — scrub PII from text and logs (check-digit-validated detectors, no false hits).
